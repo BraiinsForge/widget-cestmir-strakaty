@@ -1,0 +1,16 @@
+[package]
+name = "cestmir-strakaty"
+version = "0.3.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+bmc-wasm-sdk.workspace = true
+deck-youtube-atom.workspace = true
+
+[dev-dependencies]
+deck-youtube-atom = { workspace = true, features = ["fuel-probe"] }

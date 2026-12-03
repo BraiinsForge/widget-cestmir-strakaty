@@ -1,0 +1,14 @@
+[workspace]
+resolver = "3"
+members = ["cestmir-strakaty", "cestmir-a-daniela"]
+
+[workspace.dependencies]
+bmc-wasm-sdk = { git = "https://github.com/BraiinsForge/bmc-main", branch = "bmcpkgs/stable-26.11" }
+deck-youtube-atom = { git = "https://github.com/BraiinsForge/deck-youtube-atom", tag = "v0.1.0" }
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

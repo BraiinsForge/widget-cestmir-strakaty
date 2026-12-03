@@ -1,0 +1,83 @@
+{
+  "uid": "2a755411-8c05-42ce-ab9f-96fc9b5dc262",
+  "version": "0.3.0",
+  "name": "Čestmír & Daniela feed",
+  "description": "The latest episodes of Čestmír & Daniela from Čestmír Strakatý's YouTube channel.",
+  "binary": "bin/cestmir-a-daniela",
+  "icon": "assets/icon.svg",
+  "category": "utility",
+  "supported_viewports": [
+    {
+      "type": "rectangular",
+      "min_width": 1280,
+      "max_width": 1280,
+      "min_height": 480,
+      "max_height": 480
+    }
+  ],
+  "params": {
+    "videos_shown": {
+      "name": "Videos shown",
+      "type": "integer",
+      "default_value": 3,
+      "description": "The latest matching uploads take turns on the screen, newest first. Tap the thumbnail to move to the next.",
+      "enum_values": [
+        {
+          "value": 1,
+          "label": "1 (the latest only)"
+        },
+        {
+          "value": 2,
+          "label": "2"
+        },
+        {
+          "value": 3,
+          "label": "3"
+        },
+        {
+          "value": 4,
+          "label": "4"
+        },
+        {
+          "value": 5,
+          "label": "5"
+        }
+      ]
+    },
+    "seconds_per_video": {
+      "name": "Seconds per video",
+      "type": "integer",
+      "default_value": 15,
+      "enum_values": [
+        {
+          "value": 10,
+          "label": "10 seconds"
+        },
+        {
+          "value": 15,
+          "label": "15 seconds"
+        },
+        {
+          "value": 30,
+          "label": "30 seconds"
+        },
+        {
+          "value": 60,
+          "label": "1 minute"
+        }
+      ]
+    },
+    "show_views": {
+      "name": "Show views",
+      "description": "Show the video's view count beside its age",
+      "type": "boolean",
+      "default_value": false
+    },
+    "show_likes": {
+      "name": "Show likes",
+      "description": "Show the video's like count beside its age",
+      "type": "boolean",
+      "default_value": false
+    }
+  }
+}
